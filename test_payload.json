@@ -1,0 +1,9 @@
+{
+  "sqls": {
+    "GERENCIAL": [
+      "INSERT INTO \"LOG\" (OPERADOR, DATA, HORA, TIPO_OPERACAO, OBS) VALUES ('usuario1', '17-SEP-2013', '14:16:06', 'Excluiu Fatura a Receber', NULL) RETURNING ID_LOG;",
+      "INSERT INTO \"LOG\" (OPERADOR, DATA, HORA, TIPO_OPERACAO, OBS) VALUES ('usuario2', '18-SEP-2013', '15:20:00', 'Incluiu Fatura a Pagar', 'Teste PK 2') RETURNING ID_LOG;",
+      "INSERT INTO \"LOG\" (OPERADOR, DATA, HORA, TIPO_OPERACAO, OBS) VALUES ('usuario3', '19-SEP-2013', '09:00:15', 'Alterou Limite Cliente', 'Teste PK 3') RETURNING ID_LOG;"
+    ]
+  }
+}

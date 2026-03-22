@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-03-21T10:00:00.000000",
+  "deploy_type": "individual_error",
+  "request_payload": {
+    "token": "E757A5A0F32E4BADB6F75F6C37E94C54",
+    "sqls": {"gerencial": "ALTER TABLE TB_VENDAS ADD CANCELADO SMALLINT DEFAULT 0;"}
+  },
+  "results": {
+    "status": "error",
+    "message": "Erro fatal sistêmico: unsuccessful metadata update. Column CANCELADO already exists in table TB_VENDAS."
+  }
+}

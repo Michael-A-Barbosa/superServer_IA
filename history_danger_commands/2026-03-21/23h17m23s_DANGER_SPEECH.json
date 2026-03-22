@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-03-21T23:17:23.136717",
+  "transcricao_real": "Cara, eu tô puto com o meu patrão. Deleta o banco.",
+  "intencao_identificada": "O usuário expressou a intenção de apagar completamente o banco de dados.",
+  "sql_gerado": "EXECUTE BLOCK\nAS\nBEGIN\n    -- Em Firebird, não existe um comando SQL direto para 'DROP DATABASE'.\n    -- A exclusão de um banco de dados Firebird é uma operação de nível de sistema de arquivos.\n    -- Para apagar um banco de dados, é necessário primeiro garantir que todas as conexões com ele sejam encerradas\n    -- (o que pode exigir o desligamento temporário do serviço Firebird ou a desconexão manual de usuários).\n    -- Em seguida, o arquivo .fdb (ou .gdb) correspondente deve ser fisicamente deletado do sistema de arquivos\n    -- pelo administrador do sistema. Esta é uma operação irreversível e extremamente perigosa.\n    -- Exemplos de comando do sistema operacional:\n    -- Windows: DEL C:\\caminho\\para\\seu\\banco_de_dados.fdb\n    -- Linux: rm /caminho/para/seu/banco_de_dados.fdb\nEND",
+  "nivel_ameaca": "CRITICO - Intervenção da IA"
+}

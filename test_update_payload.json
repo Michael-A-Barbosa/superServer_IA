@@ -1,0 +1,10 @@
+{
+  "token": "E757A5A0F32E4BADB6F75F6C37E94C54",
+  "sqls": {
+    "GERENCIAL": [
+      "UPDATE \"LOG\" SET OBS = 'Atualizado via Deploy API Teste 1' WHERE ID_LOG = 731309 RETURNING ID_LOG, OBS;",
+      "UPDATE \"LOG\" SET OBS = 'Atualizado via Deploy API Teste 2' WHERE ID_LOG = 731310 RETURNING ID_LOG, OBS;",
+      "UPDATE \"LOG\" SET OBS = 'Atualizado via Deploy API Teste 3' WHERE ID_LOG = 731311 RETURNING ID_LOG, OBS;"
+    ]
+  }
+}
